@@ -1,5 +1,6 @@
 <div align="center">
-<img width="220" alt="Mosaify" src="https://github.com/user-attachments/assets/aba6486e-4c9e-4e84-be02-d9e7b3e50233" />
+<img width="1024" height="1024" alt="Parigren-Full-Logo" src="https://github.com/user-attachments/assets/3ea3afa6-342e-4800-8691-16507c5bdc43" />
+
   <h1>Mosaify</h1>
 
   <p><strong>A general-purpose AI video generation platform.</strong></p>
